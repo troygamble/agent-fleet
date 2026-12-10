@@ -4,9 +4,9 @@ How I run three small businesses with a fleet of AI agents.
 
 I'm a solo founder in Bendigo, Australia. I run three live businesses:
 
-- [Production AI](https://www.productionai.institute): written recovery reviews for stalled AI and technology programmes, and fractional CTO work.
-- [Grantroo](https://grantroo.com.au): done-for-you grant applications for Australian small businesses.
-- [Matchosaurus](https://matchosaurus.com): matching kid-and-adult apparel on Shopify.
+- Business A, a technology advisory practice: written recovery reviews for stalled AI and technology programmes, and fractional CTO work.
+- Business B, a grants service: done-for-you grant applications for Australian small businesses.
+- Business C, an apparel store on Shopify.
 
 One person can't run three businesses by hand. A pile of agents with no structure doesn't run them either. This repo is the operating model I settled on: who owns what, how work moves, what needs my sign-off, and what I cut.
 
@@ -49,9 +49,9 @@ The result:
 
 | Venture | Before | After |
 |---|---|---|
-| Production AI | Several one-off helpers | 1 CEO, no standing workers |
-| Grantroo | CEO plus engineering, compliance, marketing, lab, red team | 1 CEO + 1 worker (revenue: outreach and closing) |
-| Matchosaurus | CEO plus growth, ops, red team | 1 CEO + 1 worker (growth: organic posts) |
+| Business A | Several one-off helpers | 1 CEO, no standing workers |
+| Business B | CEO plus engineering, compliance, marketing, lab, red team | 1 CEO + 1 worker (revenue: outreach and closing) |
+| Business C | CEO plus growth, ops, red team | 1 CEO + 1 worker (growth: organic posts) |
 
 Paused, not deleted. If a paused agent is needed again, it comes back. So far none has.
 
@@ -65,9 +65,9 @@ flowchart TD
     O -->|approves outbound and paid actions| C2
     O -->|approves outbound and paid actions| C3
 
-    C1[CEO: Production AI]
-    C2[CEO: Grantroo]
-    C3[CEO: Matchosaurus]
+    C1[CEO: Business A]
+    C2[CEO: Business B]
+    C3[CEO: Business C]
 
     C2 --> W2[Worker: Revenue]
     C3 --> W3[Worker: Growth]

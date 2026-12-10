@@ -1,0 +1,19 @@
+# Example routine definition (sanitised)
+name: inbox-triage
+owner: ceo-agent
+schedule: "twice daily, morning and afternoon"
+purpose: "Make sure a customer question never waits a day for a reply."
+
+steps:
+  - read new messages in the venture inbox
+  - label each: customer question, order, supplier, spam
+  - draft replies to customer questions
+  - add drafts to the approval queue
+
+approval:
+  required_for: sending any reply
+  approver: owner
+
+stop_or_pause_if:
+  - no customer messages for 14 days
+  - the routine duplicates another routine
